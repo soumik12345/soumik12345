@@ -2,7 +2,7 @@
 
 ### About Me
 
-- 🧑‍💻 I am currently working as Priciple Scientist at [Eka.Care](https://huggingface.co/ekacare).
+- 🧑‍💻 I am currently working as Pricipal Scientist at [Eka.Care](https://huggingface.co/ekacare).
 - 📣 I am a [Google Developer Expert](https://developers.google.com/community/experts/directory/profile/profile-soumik-rakshit) in Machine Learning.
 - 💼 I have formerly worked at [AthenaAgent](https://athenaagent.com/), [Roboflow](https://roboflow.com/) and [Weights & Biases](https://wandb.ai/site) as Machine Learning Engineer.
 - 👷‍♂️ I'm currently working actively on pre-training and post-training paradigms for foundation models for medicine.
